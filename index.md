@@ -53,6 +53,10 @@ Current areas of study include:
 
 # Projects
 
+### [OM 620 – Supply Chain Data Analysis](./om620.html)
+
+Analysis of manufacturing transaction data using Python, with a focus on data cleaning and safety stock calculations.
+
 ## Creating My E-Portfolio
 
  I created an e-portfolio using GitHub Pages and the Jekyll Minimal theme. The project was to create an e-portfolio into a website and creating a separate page explaining the process.
