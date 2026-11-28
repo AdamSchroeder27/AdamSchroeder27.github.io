@@ -1,3 +1,9 @@
+---
+layout: default
+title: OM 620 Assignments 1 and 2
+permalink: /om620/
+---
+
 # OM 620 Assignments 1 and 2
 
 **The combined Jupyter Notebook containing both assignments is located in the notebooks folder. Both datasets used throughout the assignments are included in the data folder.**
