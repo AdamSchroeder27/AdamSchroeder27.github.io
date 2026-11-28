@@ -53,7 +53,7 @@ Current areas of study include:
 
 # Projects
 
-### [OM 620 – Supply Chain Data Analysis](./om620.html)
+### [OM 620 – Supply Chain Data Analysis](./OM_620_Assignments_1_&_2.html)
 
 Analysis of manufacturing transaction data using Python, with a focus on data cleaning and safety stock calculations.
 
