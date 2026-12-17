@@ -1,3 +1,8 @@
+---
+layout: default
+title: OM 620 Assignments 1 and 2
+permalink: /om620/
+---
 # OM 620 Assignments 1 and 2 — Safety Stock Calculation
 
 ## Project Overview
