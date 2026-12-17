@@ -53,7 +53,7 @@ Current areas of study include:
 
 # Projects
 
-### [OM 620 Assignments 1 and 2](./OM_620_Assignments_1_&_2.md)
+### [OM 620 Assignments 1 and 2](./om620/)
 
 Analysis of manufacturing transaction data.
 
