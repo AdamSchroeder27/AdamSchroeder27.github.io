@@ -22,4 +22,4 @@ For the second assignment, we revised some of the data cleaning decisions we mad
 
 These assignments helped me become more comfortable working with larger datasets in Python. I gained a better understanding of how to use pandas to manipulate data and perform calculations on grouped data. One of the more important things I took away from these assignments was how much data cleaning can influence the results of an analysis. Looking at our original cleaning methods in Assignment 2 helped show this. It also helped me understand why removing data is not always the best approach when dealing with missing or unusual values. I found it helpful to apply what we have been learning in Python to supply chain concepts covered in our other courses. Calculating safety stock using a larger dataset gave me a better understanding of how Python can be used in inventory management and how it can make performing calculations on large data sets of SKUs easier.
 
-[Assignments 1 & 2 Repository](https://github.com/AdamSchroeder27/OM_620_Assignments_1&2)
+[Assignments 1 & 2 Repository](https://github.com/AdamSchroeder27/OM_620_Assignments)
