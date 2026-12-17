@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-# Outline of how my e-portfolia was built
+# Outline of how my e-portfolio was built
 
 In order to create a an e-portfolia using my github username I followed the following steps. I used the **Minimal** Jekyll theme provided which helped create the classic resume look. The idea was to put my all of my proffessional experiences and education in one place, that is easily distributable. This will eventually be a hub for class projects in one place.
 
