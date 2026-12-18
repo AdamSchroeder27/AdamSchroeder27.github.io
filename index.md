@@ -30,7 +30,7 @@ A guide to how I created my e-portfolio using GitHub Pages and the Jekyll Minima
 
 - Supported operations and technology across multiple school sites throughout Southern California.
 - Managed technology assets, inventory, and device lifecycle processes.
-- Worked with systems including NetSuite, Microsoft Intune, Google Admin Consoled, Zendesk, and Excel.
+- Worked with systems including NetSuite, Microsoft Intune, Google Admin Console, Zendesk, and Excel.
 - Developed process improvements to increase efficiency, accuracy, and visibility across operations.
 
 ## Operations & Technology Specialist 

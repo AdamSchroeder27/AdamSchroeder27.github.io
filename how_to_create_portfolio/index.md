@@ -3,7 +3,7 @@ layout: default
 ---
 # Outline of how my e-portfolio was built
 
-In order to create a an e-portfolia using my github username I followed the following steps. I used the **Minimal** Jekyll theme provided which helped create the classic resume look. The idea was to put my all of my proffessional experiences and education in one place, that is easily distributable. This will eventually be a hub for class projects in one place.
+In order to create a an e-portfolia using my github username I followed the following steps. I used the **Minimal** Jekyll theme provided which helped create the classic resume look. The idea was to put my all of my professional experiences and education in one place, that is easily distributable. This will eventually be a hub for class projects in one place.
 
 The theme controls the appearance of the website, in only added my personal information to it. I did not change the original theme's layout or styling. Most of what I worked on was the configuration file and the Markdown file that holds the homepage.
 
@@ -48,7 +48,7 @@ In order to add in proper formatting, I used basic markdown language. The number
 
 ### Pushing up the changes and Jupyter Testing
 
-Once the theme and homepage files were in the repository, the last part of Milestone I was committing and pushing the changes to GitHub. The assignment also required checking the **Actions** tab for a successful Pages buildt, and then visiting the public website to make sure the changes actually appeared. In addition I created a second Jupyter notebook for a testing enviroment seperate from my main index that provided trial and error without changing my main.
+Once the theme and homepage files were in the repository, the last part of Milestone I was committing and pushing the changes to GitHub. The assignment also required checking the **Actions** tab for a successful Pages built, and then visiting the public website to make sure the changes actually appeared. In addition I created a second Jupyter notebook for a testing enviroment seperate from my main index that provided trial and error without changing my main.
 
 I think it's worth doing both checks. Having the files on GitHub doesn't tell you how they look on the website. The published page is where I can see whether the headings, photo, and links came through correctly, after checking internally and with Jupyter
 
@@ -64,7 +64,7 @@ The important part of the folder layout now looks like this:
 
 ![My website configuration](../assets/img/layout2.png)
 
-The homepage's `index.md` is still at the topof the repository. The second `index.md` is inside the new folder. The file is [adamschroeder27.github.io/building-my-eportfolio/](https://adamschroeder27.github.io/how_to_create_portfolio/) once it is published.
+The homepage's `index.md` is still at the top of the repository. The second `index.md` is inside the new folder. Once published, the page can be accessed at [adamschroeder27.github.io/how_to_create_portfolio/](https://adamschroeder27.github.io/how_to_create_portfolio/).
 
 ### Connecting it to the homepage
 
