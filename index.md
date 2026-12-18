@@ -53,12 +53,16 @@ Current areas of study include:
 
 # Projects
 
+# Projects
+
+### [OM 621 Assignments 1, 2, and 3](./om621/)
+
+Transportation cost estimation and forecasting using Python, data visualization, and Microsoft Power BI.
+
 ### [OM 620 Assignments 1 and 2](./om620/)
 
-Analysis of manufacturing transaction data.
+Analysis of manufacturing transaction data and safety stock calculations using Python.
 
-## Creating My E-Portfolio
+### [Creating My E-Portfolio](./how_to_create_portfolio/)
 
- I created an e-portfolio using GitHub Pages and the Jekyll Minimal theme. The project was to create an e-portfolio into a website and creating a separate page explaining the process.
-
-[View my e-portfolio development guide](https://adamschroeder27.github.io/how_to_create_portfolio/)
+A guide to how I created my e-portfolio using GitHub Pages and the Jekyll Minimal theme.

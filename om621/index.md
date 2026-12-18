@@ -4,12 +4,6 @@ title: OM 621 Assignments
 permalink: /om621/
 ---
 
-## Accessing the Project
-
-To explore the Python analysis, open the notebook located in the notebooks folder. The notebook uses Pandas and Plotnine, and the corresponding dataset is located in the data folder.
-
-To interact with the dashboard and its slicers, download the Power BI report from the pbi folder and open it in Power BI Desktop. If refreshing the report, the data source paths may need to be updated to match the location of the downloaded datasets.
-
 # OM 621 Assignments: Transportation Cost Estimation and Forecasting
 
 ## Executive Summary
@@ -25,8 +19,6 @@ Each of the three assignments focused on a different part of the problem:
 - **Assignment 3:** Creating an interactive Power BI dashboard to analyze transportation costs, invoice delays, and forecast future spending.
 
 Looking at the data, I found that invoice delays varied by transportation mode, higher invoice amounts were generally associated with longer delays, and transportation spending appeared to follow a similar seasonal pattern each year. I used what I learned from the data analysis to create a Power BI dashboard that displays historical transportation costs and provides a 12-month forecast.
-
-### Project Resources
 
 ### Project Resources
 
@@ -172,6 +164,13 @@ If I were to continue working on this project, I would like to use some of the i
 - `notebooks/` — Python notebook containing the analysis and visualizations.
 - `plots/` — Refined Python visualizations and Assignment 1 storyboard.
 - `pbi/` — Power BI report and dashboard screenshots.
+
+## Accessing the Project
+
+To explore the Python analysis, open the notebook located in the notebooks folder. The notebook uses Pandas and Plotnine, and the corresponding dataset is located in the data folder.
+
+To interact with the dashboard and its slicers, download the Power BI report from the pbi folder and open it in Power BI Desktop. If refreshing the report, the data source paths may need to be updated to match the location of the downloaded datasets.
+
 
 ## References
 
