@@ -94,3 +94,4 @@ The main thing I learned from this assignment is how the files are connected: `_
 - [GitHub Pages documentation — Creating a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
 - [Visual Studio Code — Markdown editing](https://code.visualstudio.com/docs/languages/markdown). Reference for Markdown preview.
 - OpenAI. (2026). *ChatGPT* [Large language model]. https://chatgpt.com/. Guided on markdown language required for folder layout and inserting images.
+- [GitHub Pages Minimal Theme](https://github.com/pages-themes/minimal)
