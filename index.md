@@ -9,6 +9,20 @@ layout: default
 
 I am a Master of Science in Supply Chain Analytics student at California State University San Marcos with professional experience in operations, technology, inventory management, and process improvement. My background includes supporting multi-site operations, managing technology assets, improving workflows, and working with business systems such as NetSuite and Excel. I am currently developing my skills in data analytics, Python, ERP systems, and quantitative supply chain methods. My goal is to apply analytics to improve operational efficiency and support better business decision-making.
 
+# Projects
+
+### [OM 621 Assignments 1, 2, and 3](./om621/)
+
+Transportation cost estimation and forecasting using Python, data visualization, and Microsoft Power BI.
+
+### [OM 620 Assignments 1 and 2](./om620/)
+
+Analysis of manufacturing transaction data and safety stock calculations using Python.
+
+### [Creating My E-Portfolio](./how_to_create_portfolio/)
+
+A guide to how I created my e-portfolio using GitHub Pages and the Jekyll Minimal theme.
+
 # Professional Experience
 
 ## Operations & Technology Lead 
@@ -51,18 +65,3 @@ Current areas of study include:
 
 **Bachelor of Science in Marketing**
 
-# Projects
-
-# Projects
-
-### [OM 621 Assignments 1, 2, and 3](./om621/)
-
-Transportation cost estimation and forecasting using Python, data visualization, and Microsoft Power BI.
-
-### [OM 620 Assignments 1 and 2](./om620/)
-
-Analysis of manufacturing transaction data and safety stock calculations using Python.
-
-### [Creating My E-Portfolio](./how_to_create_portfolio/)
-
-A guide to how I created my e-portfolio using GitHub Pages and the Jekyll Minimal theme.
